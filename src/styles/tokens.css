@@ -1,0 +1,71 @@
+:root {
+  /* === Warm Palette === */
+  --color-cream: #FDF8F0;
+  --color-rice-white: #FFFBF5;
+  --color-ink-black: #1C1613;
+  --color-charcoal: #3A322C;
+  --color-warm-gray: #8C8279;
+
+  /* === Accent Reds === */
+  --color-akamai-red: #C84B31;
+  --color-torii-red: #A63C24;
+  --color-sakura-pink: #F2C4C4;
+
+  /* === Gold / Wood === */
+  --color-dashi-gold: #D4A853;
+  --color-cypress: #B8956A;
+  --color-washi: #E8DCC8;
+
+  /* === Ocean Blues === */
+  --color-ocean-deep: #2C5F7C;
+  --color-ocean-mist: #A8C8D8;
+  --color-wasabi-green: #7A9A3A;
+
+  /* === Functional === */
+  --color-badge-bg: var(--color-akamai-red);
+  --color-badge-text: var(--color-cream);
+  --color-overlay: rgba(28, 22, 19, 0.7);
+  --color-border: var(--color-washi);
+  --color-success: var(--color-wasabi-green);
+
+  /* === Shadows === */
+  --shadow-card: 0 2px 12px rgba(28, 22, 19, 0.08);
+  --shadow-card-hover: 0 8px 30px rgba(28, 22, 19, 0.14);
+  --shadow-modal: 0 20px 60px rgba(28, 22, 19, 0.25);
+  --shadow-glow: 0 0 20px rgba(200, 75, 49, 0.3);
+
+  /* === Spacing === */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px;
+  --space-4: 16px; --space-5: 20px; --space-6: 24px;
+  --space-8: 32px; --space-10: 40px; --space-12: 48px;
+  --space-16: 64px; --space-20: 80px;
+
+  /* === Radii === */
+  --radius-sm: 6px; --radius-md: 12px; --radius-lg: 20px; --radius-full: 9999px;
+
+  /* === Typography === */
+  --font-display: 'Noto Serif JP', 'Source Han Serif', 'Songti SC', serif;
+  --font-body: 'Noto Sans JP', 'Source Han Sans', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem;
+  --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.5rem;
+  --text-3xl: 2rem; --text-4xl: 2.5rem; --text-5xl: 3.5rem;
+  --leading-tight: 1.2; --leading-normal: 1.6; --leading-relaxed: 1.8;
+
+  /* === Z-Index === */
+  --z-base: 1; --z-header: 50; --z-modal: 100; --z-sound-toggle: 300;
+
+  /* === Transitions === */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-cream: #1C1613;
+    --color-rice-white: #2A2320;
+    --color-ink-black: #FDF8F0;
+    --color-charcoal: #D5CFC9;
+    --color-warm-gray: #A09890;
+  }
+}

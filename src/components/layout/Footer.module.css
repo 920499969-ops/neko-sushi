@@ -1,0 +1,22 @@
+.footer { background: linear-gradient(180deg, var(--color-cream) 0%, rgba(184,149,106,0.08) 100%); border-top: 1px solid var(--color-washi); padding: 80px 24px 40px; }
+.inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr auto; gap: 48px; align-items: start; }
+.brand { display: flex; flex-direction: column; gap: 8px; }
+.name { font-family: var(--font-display); font-size: var(--text-2xl); color: var(--color-ink-black); }
+.tagline { font-size: var(--text-sm); color: var(--color-warm-gray); font-style: italic; }
+.info { display: flex; gap: 40px; }
+.block { display: flex; flex-direction: column; gap: 6px; }
+.label { font-family: var(--font-display); font-size: var(--text-sm); color: var(--color-charcoal); margin-bottom: 4px; letter-spacing: 0.04em; }
+.block p { font-size: var(--text-sm); color: var(--color-warm-gray); line-height: 1.8; }
+.closed { color: var(--color-akamai-red) !important; font-size: var(--text-xs) !important; margin-top: 2px; }
+.station { font-size: var(--text-xs) !important; }
+.contact { color: var(--color-warm-gray); }
+.mascot { display: flex; align-items: center; justify-content: center; }
+.bottom { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--color-washi); text-align: center; }
+.pawTrail { display: flex; justify-content: center; gap: 4px; margin-bottom: 16px; }
+.pawPrint { font-size: 14px; opacity: 0; animation: pawAppear 0.3s ease-out forwards; }
+@keyframes pawAppear { from { opacity: 0; transform: translateY(8px) scale(0.5); } to { opacity: 0.6; transform: translateY(0) scale(1); } }
+.copy { font-size: var(--text-xs); color: var(--color-warm-gray); }
+.made { font-size: var(--text-xs); color: var(--color-cypress); margin-top: 4px; }
+.staffLink { display: inline-block; margin-top: 12px; font-size: var(--text-xs); color: var(--color-warm-gray); text-decoration: none; opacity: 0.5; transition: opacity 0.2s, color 0.2s; }
+.staffLink:hover { opacity: 1; color: var(--color-akamai-red); }
+@media (max-width: 768px) { .inner { grid-template-columns: 1fr; gap: 32px; text-align: center; } .info { flex-direction: column; align-items: center; gap: 24px; } .mascot { order: -1; } }

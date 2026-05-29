@@ -1,0 +1,99 @@
+{
+  "translation": {
+    "nav": { "home": "首页", "menu": "菜单", "about": "关于", "contact": "联系", "reserve": "预约" },
+    "hero": {
+      "slide1": { "title": "匠心握寿司", "subtitle": "每一贯，皆是江户前的心意" },
+      "slide2": { "title": "猫と寿司の空間", "subtitle": "在猫咪的陪伴下享用美味" },
+      "slide3": { "title": "每日新鲜直达", "subtitle": "从丰洲市场精选当季食材" },
+      "slide4": { "title": "温暖的日式空间", "subtitle": "桧木吧台，感受匠人温度" },
+      "slide5": { "title": "一期一会", "subtitle": "珍惜与您的每一次相遇" },
+      "slide6": { "title": "大福の日常", "subtitle": "看板猫大福每天都在吧台等你" }
+    },
+    "menu": { "title": "精选菜品", "subtitle": "猫主厨的得意之作", "viewFull": "查看完整菜单" },
+    "about": { "title": "关于我们", "subtitle": "一位日本匠人与猫的上海故事" },
+    "contact": { "title": "来访信息", "subtitle": "期待您的光临" },
+    "dish": {
+      "sakeAburi": "三文鱼炙烤握寿司",
+      "sakeAburi.desc": "火炙三文鱼腹肉，搭配秘制煮切酱油，入口即化的温润口感。",
+      "otoro": "大脂金枪鱼刺身",
+      "otoro.desc": "精选蓝鳍金枪鱼大脂部位，雪花般的脂肪纹理，入口甘甜绵长。",
+      "nekoMaki": "猫咪特选卷",
+      "nekoMaki.desc": "本店招牌卷物，融合金枪鱼、三文鱼、牛油果与奶油芝士，猫咪也忍不住的美味。",
+      "hamachi": "鰤鱼握寿司",
+      "hamachi.desc": "当季肥美鰤鱼，点缀柚子胡椒，清爽与油脂的完美平衡。",
+      "ebiTempura": "炸虾天妇罗卷",
+      "ebiTempura.desc": "酥脆炸虾搭配清脆黄瓜，淋上自制甜酱，口感层次丰富。",
+      "unagi": "鳗鱼卷",
+      "unagi.desc": "炭烤鳗鱼搭配秘制蒲烧酱，撒上芝麻，香浓醇厚。",
+      "ikura": "三文鱼子军舰",
+      "ikura.desc": "饱满的三文鱼子在口中爆开，海洋的鲜美瞬间绽放。",
+      "maguroTataki": "微炙金枪鱼",
+      "maguroTataki.desc": "表面轻炙的金枪鱼，搭配柚子醋与脆蒜片，风味层次丰富。",
+      "kappaMaki": "河童卷",
+      "kappaMaki.desc": "清爽的黄瓜卷，简单纯粹，素食者的最佳选择。",
+      "nekoPurr": "猫咪布丁",
+      "nekoPurr.desc": "手工抹茶布丁，选用北海道牛乳与宇治抹茶，猫咪造型可爱至极。",
+      "misoShiru": "味增汤",
+      "misoShiru.desc": "传统白味增汤底，嫩豆腐与新鲜海带，温暖治愈。",
+      "edamame": "盐煮毛豆",
+      "edamame.desc": "日本直送枝豆，简单盐煮，最纯粹的下酒小菜。",
+      "matchaLatte": "抹茶拿铁",
+      "matchaLatte.desc": "宇治抹茶与北海道牛乳的完美融合，可选冷热。",
+      "sakeFlight": "日本酒品鉴套装",
+      "sakeFlight.desc": "精选三款或五款日本清酒，从纯米大吟酿到浊酒，体验日本酒之美。",
+      "nekoTemaki": "猫咪手卷",
+      "nekoTemaki.desc": "现点现做的猫咪造型手卷，金枪鱼与三文鱼的经典搭配，外层海苔酥脆可口。",
+      "daifukuMochi": "大福",
+      "daifukuMochi.desc": "手工制作日式大福，软糯的糯米皮包裹着红豆馅和抹茶奶油。以看板猫大福命名。"
+    },
+    "ingredient": {
+      "salmonBelly": "三文鱼腹", "sushiRice": "醋饭", "nikiriSoy": "煮切酱油",
+      "fattyTuna": "蓝鳍金枪鱼大脂", "freshWasabi": "现磨山葵", "shiso": "紫苏叶",
+      "tuna": "金枪鱼", "salmon": "三文鱼", "avocado": "牛油果", "creamCheese": "奶油芝士",
+      "yellowtail": "鰤鱼", "yuzuKosho": "柚子胡椒",
+      "shrimp": "鲜虾", "tempuraBatter": "天妇罗面衣", "cucumber": "黄瓜", "kewpie": "日式蛋黄酱",
+      "eel": "鳗鱼", "unagiSauce": "蒲烧酱", "sesame": "芝麻",
+      "salmonRoe": "三文鱼子", "nori": "海苔",
+      "searedTuna": "微炙金枪鱼", "ponzu": "柚子醋", "garlicChips": "脆蒜片", "greenOnion": "葱花",
+      "matcha": "抹茶", "hokkaidoMilk": "北海道牛乳", "azuki": "红豆",
+      "whiteMiso": "白味增", "tofu": "豆腐", "wakame": "裙带菜",
+      "edamame": "毛豆", "seaSalt": "海盐",
+      "ceremonialMatcha": "宇治抹茶", "mochi": "糯米",
+      "junmaiDaiginjo": "纯米大吟酿", "junmai": "纯米酒", "nigori": "浊酒"
+    },
+    "pairing": {
+      "dassai": "推荐搭配：獭祭 23 纯米大吟酿",
+      "hakkaisan": "推荐搭配：八海山 纯米吟酿",
+      "junmai": "推荐搭配：精选纯米酒"
+    },
+    "prep": { "5min": "制作时间：约5分钟", "10min": "制作时间：约10分钟", "15min": "制作时间：约15分钟", "20min": "制作时间：约20分钟" },
+    "category": {
+      "recommended": "主厨推荐", "nigiri": "握寿司", "maki": "卷物", "sashimi": "刺身",
+      "temaki": "手卷", "appetizer": "前菜", "dessert": "甜品", "drinks": "饮品", "special": "季节限定"
+    },
+    "recommended": "推荐", "seasonal": "季节限定", "vegetarian": "素食",
+    "detail": { "ingredients": "食材", "allergens": "过敏原", "pairing": "推荐搭配", "prepTime": "制作时间" },
+    "restaurant": {
+      "name": "猫寿司 · Neko Sushi",
+      "tagline": "猫と共に、至福の一貫を",
+      "story": "来自东京的寿司职人田中诚（Makoto Tanaka），带着对寿司的执着与对猫咪的热爱，来到上海开设了这家猫寿司。二十年的江户前修行，让他坚信最好的寿司需要最好的食材和最温暖的心意。店铺的吉祥物是一只名叫「大福」的三色猫，它的身影遍布餐厅的每个角落。我们相信，美食与猫，是这个世界上最治愈的两样东西。",
+      "address": "上海市静安区巨鹿路188号",
+      "district": "静安区",
+      "nearestStation": "最近地铁：南京西路站（2号线/12号线）",
+      "phone": "电话",
+      "email": "邮箱"
+    },
+    "hours": {
+      "title": "营业时间",
+      "weekday": "周一至周五",
+      "weekend": "周六至周日",
+      "lunch": "午餐",
+      "dinner": "晚餐",
+      "closed": "周二定休"
+    },
+    "footer": { "copyright": "© 2025 Neko Sushi. All rights reserved.", "madeWith": "用爱与鱼制作于上海" },
+    "lang": { "switch": "切换语言", "zh": "中文", "en": "English", "ja": "日本語", "ko": "한국어" },
+    "sound": { "mute": "静音", "unmute": "取消静音" },
+    "notFound": { "title": "页面未找到", "message": "猫咪打翻了这一页...请返回首页吧", "backHome": "返回首页" }
+  }
+}

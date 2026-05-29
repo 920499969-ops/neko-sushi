@@ -1,0 +1,99 @@
+{
+  "translation": {
+    "nav": { "home": "홈", "menu": "메뉴", "about": "소개", "contact": "연락처", "reserve": "예약" },
+    "hero": {
+      "slide1": { "title": "장인의 초밥", "subtitle": "한 점 한 점에 담긴 에도마에의 정성" },
+      "slide2": { "title": "고양이와 초밥의 공간", "subtitle": "고양이와 함께하는 행복한 시간" },
+      "slide3": { "title": "매일 신선 직송", "subtitle": "도요스 시장에서 엄선한 제철 식재료" },
+      "slide4": { "title": "따뜻한 일식 공간", "subtitle": "히노키 카운터에서 느끼는 장인의 온기" },
+      "slide5": { "title": "일기일회", "subtitle": "당신과의 만남을 소중히" },
+      "slide6": { "title": "다이후쿠의 하루", "subtitle": "마스코트 고양이 다이후쿠가 카운터에서 기다립니다" }
+    },
+    "menu": { "title": "엄선 요리", "subtitle": "고양이 셰프의 자신작", "viewFull": "전체 메뉴 보기" },
+    "about": { "title": "우리에 대하여", "subtitle": "한 일본 장인과 고양이의 상하이 이야기" },
+    "contact": { "title": "방문 정보", "subtitle": "방문을 기다립니다" },
+    "dish": {
+      "sakeAburi": "연어 아부리 초밥",
+      "sakeAburi.desc": "불에 살짝 구운 연어 뱃살, 비법 니키리 간장과 함께. 입안에서 사르르 녹습니다.",
+      "otoro": "오토로 사시미",
+      "otoro.desc": "엄선한 참치 대뱃살. 눈꽃 같은 마블링, 달콤하고 긴 여운.",
+      "nekoMaki": "고양이 스페셜 롤",
+      "nekoMaki.desc": "우리 가게 대표 메뉴. 참치, 연어, 아보카도, 크림치즈의 환상 조화. 고양이도 반한 맛.",
+      "hamachi": "방어 초밥",
+      "hamachi.desc": "제철 기름진 방어에 유자코쇼 악센트. 산뜻함과 풍미의 완벽 균형.",
+      "ebiTempura": "새우 튀김 롤",
+      "ebiTempura.desc": "바삭한 새우 튀김과 신선한 오이. 수제 달콤 소스로 마무리.",
+      "unagi": "장어 롤",
+      "unagi.desc": "숯불에 구운 장어에 비법 가바야키 소스, 참깨의 고소함까지. 진한 풍미.",
+      "ikura": "연어알 군함말이",
+      "ikura.desc": "톡톡 터지는 연어알이 입안 가득 바다의 감칠맛을 전합니다.",
+      "maguroTataki": "참치 타타키",
+      "maguroTataki.desc": "겉면만 살짝 구운 참치에 폰즈와 마늘칩. 상큼하고 깊은 맛.",
+      "kappaMaki": "카파마키",
+      "kappaMaki.desc": "깔끔한 오이 롤. 심플하고 순수한, 베지테리언을 위한 최고의 선택.",
+      "nekoPurr": "고양이 푸딩",
+      "nekoPurr.desc": "수제 말차 푸딩. 홋카이도 우유와 우지 말차 사용. 고양이 모양이 사랑스러워요.",
+      "misoShiru": "미소시루",
+      "misoShiru.desc": "전통 백된장국에 부드러운 두부와 신선한 다시마. 마음을 따뜻하게.",
+      "edamame": "에다마메",
+      "edamame.desc": "일본 직송 에다마메를 심플하게 소금 삶기. 술안주로 최고.",
+      "matchaLatte": "말차 라떼",
+      "matchaLatte.desc": "우지 말차와 홋카이도 우유의 완벽한 조화. 아이스/핫 선택 가능.",
+      "sakeFlight": "사케 시음 세트",
+      "sakeFlight.desc": "엄선한 일본 사케 3종 또는 5종. 준마이다이긴조부터 니고리까지.",
+      "nekoTemaki": "고양이 테마키",
+      "nekoTemaki.desc": "고양이 발 모양의 손말이 초밥. 참치와 연어의 클래식 조합을 바삭한 김에 말았습니다.",
+      "daifukuMochi": "다이후쿠 모찌",
+      "daifukuMochi.desc": "수제 일본식 모찌. 쫀득한 찹쌀피에 팥소와 말차 크림을 감쌌습니다. 마스코트 고양이 다이후쿠의 이름을 따서."
+    },
+    "ingredient": {
+      "salmonBelly": "연어 뱃살", "sushiRice": "초밥", "nikiriSoy": "니키리 간장",
+      "fattyTuna": "참다랑어 대뱃살", "freshWasabi": "생와사비", "shiso": "깻잎",
+      "tuna": "참치", "salmon": "연어", "avocado": "아보카도", "creamCheese": "크림치즈",
+      "yellowtail": "방어", "yuzuKosho": "유자코쇼",
+      "shrimp": "새우", "tempuraBatter": "튀김옷", "cucumber": "오이", "kewpie": "마요네즈",
+      "eel": "장어", "unagiSauce": "가바야키 소스", "sesame": "참깨",
+      "salmonRoe": "연어알", "nori": "김",
+      "searedTuna": "구운 참치", "ponzu": "폰즈", "garlicChips": "마늘칩", "greenOnion": "파",
+      "matcha": "말차", "hokkaidoMilk": "홋카이도 우유", "azuki": "팥",
+      "whiteMiso": "백된장", "tofu": "두부", "wakame": "미역",
+      "edamame": "에다마메", "seaSalt": "천일염",
+      "ceremonialMatcha": "우지 말차",
+      "junmaiDaiginjo": "준마이다이긴조", "junmai": "준마이", "nigori": "니고리"
+    },
+    "pairing": {
+      "dassai": "추천 페어링: 닷사이 23 준마이다이긴조",
+      "hakkaisan": "추천 페어링: 핫카이산 준마이긴조",
+      "junmai": "추천 페어링: 엄선 준마이"
+    },
+    "prep": { "5min": "조리 시간: 약 5분", "10min": "조리 시간: 약 10분", "15min": "조리 시간: 약 15분", "20min": "조리 시간: 약 20분" },
+    "category": {
+      "recommended": "셰프 추천", "nigiri": "초밥", "maki": "롤", "sashimi": "사시미",
+      "temaki": "손말이", "appetizer": "전채", "dessert": "디저트", "drinks": "음료", "special": "시즌 한정"
+    },
+    "recommended": "추천", "seasonal": "시즌 한정", "vegetarian": "베지테리언",
+    "detail": { "ingredients": "식재료", "allergens": "알레르기 유발 성분", "pairing": "추천 페어링", "prepTime": "조리 시간" },
+    "restaurant": {
+      "name": "네코 스시 · 猫寿司",
+      "tagline": "고양이와 함께, 지상의 한 점",
+      "story": "도쿄 출신의 초밥 장인 타나카 마코토. 20년간의 에도마에 수련과 고양이에 대한 사랑을 가지고 상하이에 '네코 스시'를 열었습니다. 가게의 마스코트인 삼색 고양이 '다이후쿠'는 매장 곳곳에서 만나볼 수 있습니다. 맛있는 음식과 고양이, 이 세상에서 가장 치유되는 두 가지라고 믿습니다.",
+      "address": "상하이시 징안구 쥐루루 188호",
+      "district": "징안구",
+      "nearestStation": "가까운 지하철: 난징시루역 (2호선/12호선)",
+      "phone": "전화",
+      "email": "이메일"
+    },
+    "hours": {
+      "title": "영업 시간",
+      "weekday": "월~금",
+      "weekend": "토·일",
+      "lunch": "점심",
+      "dinner": "저녁",
+      "closed": "화요일 정기 휴무"
+    },
+    "footer": { "copyright": "© 2025 Neko Sushi. All rights reserved.", "madeWith": "사랑과 생선을 담아 상하이에서" },
+    "lang": { "switch": "언어 전환", "zh": "中文", "en": "English", "ja": "日本語", "ko": "한국어" },
+    "sound": { "mute": "음소거", "unmute": "음소거 해제" },
+    "notFound": { "title": "페이지를 찾을 수 없음", "message": "고양이가 페이지를 뒤집어 놓았습니다... 홈으로 돌아가기", "backHome": "홈으로" }
+  }
+}

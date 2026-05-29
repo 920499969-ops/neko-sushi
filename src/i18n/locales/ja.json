@@ -1,0 +1,99 @@
+{
+  "translation": {
+    "nav": { "home": "ホーム", "menu": "メニュー", "about": "私たちについて", "contact": "お問い合わせ", "reserve": "予約" },
+    "hero": {
+      "slide1": { "title": "職人の握り寿司", "subtitle": "一貫一貫に込めた、江戸前の心" },
+      "slide2": { "title": "猫と寿司の空間", "subtitle": "猫たちと共に過ごす至福のひととき" },
+      "slide3": { "title": "毎日新鮮直送", "subtitle": "豊洲市場から厳選した旬の食材" },
+      "slide4": { "title": "温もりの和空間", "subtitle": "檜のカウンターで感じる職人の温もり" },
+      "slide5": { "title": "一期一会", "subtitle": "あなたとの出会いを大切に" },
+      "slide6": { "title": "大福の日常", "subtitle": "看板猫の大福がカウンターでお待ちしています" }
+    },
+    "menu": { "title": "厳選料理", "subtitle": "猫シェフの自信作", "viewFull": "全メニューを見る" },
+    "about": { "title": "私たちについて", "subtitle": "ある日本人職人と猫の上海物語" },
+    "contact": { "title": "ご来店案内", "subtitle": "お越しをお待ちしております" },
+    "dish": {
+      "sakeAburi": "サーモン炙り握り",
+      "sakeAburi.desc": "炙ったサーモンの腹身を、秘伝の煮切り醤油で。口の中でとろける温かな味わい。",
+      "otoro": "大トロ刺身",
+      "otoro.desc": "厳選した本マグロの大トロ。雪のような霜降り、甘くとろける余韻。",
+      "nekoMaki": "猫スペシャル巻き",
+      "nekoMaki.desc": "当店の看板メニュー。マグロ、サーモン、アボカドとクリームチーズの絶妙なハーモニー。",
+      "hamachi": "はまち握り",
+      "hamachi.desc": "旬の脂の乗ったはまちに、柚子胡椒のアクセント。爽やかさとコクの絶妙バランス。",
+      "ebiTempura": "海老天巻き",
+      "ebiTempura.desc": "サクサクの海老天に新鮮なきゅうり。自家製甘ダレが決め手。",
+      "unagi": "うなぎ巻き",
+      "unagi.desc": "炭火焼きの鰻に秘伝の蒲焼きダレ、ごまの香ばしさ。濃厚な味わい。",
+      "ikura": "いくら軍艦",
+      "ikura.desc": "ぷちぷち弾けるイクラが口いっぱいに広げる海の旨み。",
+      "maguroTataki": "鮪たたき",
+      "maguroTataki.desc": "表面だけ炙ったマグロにポン酢とガーリックチップ。爽やかで奥深い味わい。",
+      "kappaMaki": "かっぱ巻き",
+      "kappaMaki.desc": "さっぱりとしたきゅうりの巻物。シンプルでピュア、ベジタリアンにもおすすめ。",
+      "nekoPurr": "猫のプリン",
+      "nekoPurr.desc": "手作りの抹茶プリン。北海道牛乳と宇治抹茶使用。猫の形が愛らしい一品。",
+      "misoShiru": "味噌汁",
+      "misoShiru.desc": "伝統的な白味噌仕立て。絹ごし豆腐と新鮮なわかめ。心温まる一杯。",
+      "edamame": "枝豆",
+      "edamame.desc": "日本直送の枝豆をシンプルに塩茹で。お酒のお供に最適。",
+      "matchaLatte": "抹茶ラテ",
+      "matchaLatte.desc": "宇治抹茶と北海道牛乳の完璧な調和。アイス/ホット選べます。",
+      "sakeFlight": "日本酒飲み比べ",
+      "sakeFlight.desc": "選りすぐりの日本酒3種または5種。純米大吟醸からにごり酒まで。",
+      "nekoTemaki": "猫の手巻き",
+      "nekoTemaki.desc": "猫の手をかたどった手巻き寿司。マグロとサーモンの定番コンビをパリパリの海苔で巻きました。",
+      "daifukuMochi": "大福もち",
+      "daifukuMochi.desc": "手作りの大福もち。もちもちの生地にあんこと抹茶クリームを包みました。看板猫の大福にちなんで。"
+    },
+    "ingredient": {
+      "salmonBelly": "サーモン腹身", "sushiRice": "しゃり", "nikiriSoy": "煮切り醤油",
+      "fattyTuna": "本マグロ大トロ", "freshWasabi": "生わさび", "shiso": "大葉",
+      "tuna": "マグロ", "salmon": "サーモン", "avocado": "アボカド", "creamCheese": "クリームチーズ",
+      "yellowtail": "はまち", "yuzuKosho": "柚子胡椒",
+      "shrimp": "海老", "tempuraBatter": "天ぷら衣", "cucumber": "きゅうり", "kewpie": "マヨネーズ",
+      "eel": "うなぎ", "unagiSauce": "蒲焼きのタレ", "sesame": "ごま",
+      "salmonRoe": "いくら", "nori": "海苔",
+      "searedTuna": "炙りマグロ", "ponzu": "ポン酢", "garlicChips": "ガーリックチップ", "greenOnion": "青ねぎ",
+      "matcha": "抹茶", "hokkaidoMilk": "北海道牛乳", "azuki": "あずき",
+      "whiteMiso": "白味噌", "tofu": "豆腐", "wakame": "わかめ",
+      "edamame": "枝豆", "seaSalt": "海塩",
+      "ceremonialMatcha": "宇治抹茶", "mochi": "もち米",
+      "junmaiDaiginjo": "純米大吟醸", "junmai": "純米酒", "nigori": "にごり酒"
+    },
+    "pairing": {
+      "dassai": "おすすめのペアリング：獺祭 23 純米大吟醸",
+      "hakkaisan": "おすすめのペアリング：八海山 純米吟醸",
+      "junmai": "おすすめのペアリング：厳選純米酒"
+    },
+    "prep": { "5min": "調理時間：約5分", "10min": "調理時間：約10分", "15min": "調理時間：約15分", "20min": "調理時間：約20分" },
+    "category": {
+      "recommended": "シェフのおすすめ", "nigiri": "握り寿司", "maki": "巻物", "sashimi": "刺身",
+      "temaki": "手巻き", "appetizer": "前菜", "dessert": "デザート", "drinks": "ドリンク", "special": "季節限定"
+    },
+    "recommended": "おすすめ", "seasonal": "季節限定", "vegetarian": "ベジタリアン",
+    "detail": { "ingredients": "食材", "allergens": "アレルゲン", "pairing": "おすすめの組み合わせ", "prepTime": "調理時間" },
+    "restaurant": {
+      "name": "猫寿司 · Neko Sushi",
+      "tagline": "猫と共に、至福の一貫を",
+      "story": "東京出身の寿司職人、田中誠。二十年の江戸前修行で培った技術と猫への愛情を携えて、上海にこの「猫寿司」を開業しました。看板猫の「大福」は三毛猫で、店内のいたるところにその姿を見ることができます。美味しい料理と猫、それがこの世界で最も癒される二つのものだと信じています。",
+      "address": "上海市静安区巨鹿路188号",
+      "district": "静安区",
+      "nearestStation": "最寄り駅：南京西路駅（2号線/12号線）",
+      "phone": "電話",
+      "email": "メール"
+    },
+    "hours": {
+      "title": "営業時間",
+      "weekday": "月〜金",
+      "weekend": "土・日",
+      "lunch": "ランチ",
+      "dinner": "ディナー",
+      "closed": "火曜定休"
+    },
+    "footer": { "copyright": "© 2025 Neko Sushi. All rights reserved.", "madeWith": "上海で愛と魚を込めて" },
+    "lang": { "switch": "言語切替", "zh": "中文", "en": "English", "ja": "日本語", "ko": "한국어" },
+    "sound": { "mute": "ミュート", "unmute": "ミュート解除" },
+    "notFound": { "title": "ページが見つかりません", "message": "猫がページをひっくり返しました…トップへ戻りましょう", "backHome": "トップへ戻る" }
+  }
+}

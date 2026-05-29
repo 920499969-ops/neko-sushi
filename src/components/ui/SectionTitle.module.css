@@ -1,0 +1,6 @@
+.wrapper { text-align: center; margin-bottom: 48px; }
+.title { font-family: var(--font-display); font-size: var(--text-3xl); color: var(--color-ink-black); letter-spacing: 0.03em; }
+.subtitle { font-size: var(--text-sm); color: var(--color-warm-gray); margin-top: 8px; font-style: italic; }
+.divider { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; }
+.line { width: 32px; height: 1px; background: var(--color-akamai-red); opacity: 0.4; }
+.dot { width: 5px; height: 5px; background: var(--color-akamai-red); border-radius: 50%; }

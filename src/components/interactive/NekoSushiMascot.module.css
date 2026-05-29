@@ -1,0 +1,12 @@
+.mascot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  filter: drop-shadow(0 3px 8px rgba(28, 22, 19, 0.1));
+  transition: filter 0.3s;
+}
+
+.mascot:hover {
+  filter: drop-shadow(0 6px 16px rgba(28, 22, 19, 0.18));
+}

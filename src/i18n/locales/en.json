@@ -1,0 +1,99 @@
+{
+  "translation": {
+    "nav": { "home": "Home", "menu": "Menu", "about": "About", "contact": "Contact", "reserve": "Reserve" },
+    "hero": {
+      "slide1": { "title": "Artisan Nigiri", "subtitle": "Every piece crafted with the heart of Edomae tradition" },
+      "slide2": { "title": "Cats & Sushi", "subtitle": "Enjoy fine sushi in the company of feline friends" },
+      "slide3": { "title": "Fresh Daily", "subtitle": "Seasonal ingredients sourced from Toyosu Market" },
+      "slide4": { "title": "Warm Japanese Space", "subtitle": "Hinoki cypress counter, feel the artisan's warmth" },
+      "slide5": { "title": "Ichi-go Ichi-e", "subtitle": "Treasure each encounter, once in a lifetime" },
+      "slide6": { "title": "Daifuku's Day", "subtitle": "Our mascot cat Daifuku awaits you at the counter" }
+    },
+    "menu": { "title": "Selected Dishes", "subtitle": "The cat chef's proudest creations", "viewFull": "View Full Menu" },
+    "about": { "title": "About Us", "subtitle": "A Japanese sushi master and his cats in Shanghai" },
+    "contact": { "title": "Visit Us", "subtitle": "We look forward to welcoming you" },
+    "dish": {
+      "sakeAburi": "Salmon Aburi Nigiri",
+      "sakeAburi.desc": "Torched salmon belly over seasoned rice, brushed with house-made nikiri soy. Melts in your mouth.",
+      "otoro": "Otoro Sashimi",
+      "otoro.desc": "Premium bluefin tuna belly, marbled like snowflakes. Sweet, rich, and lingering finish.",
+      "nekoMaki": "Neko Special Roll",
+      "nekoMaki.desc": "Our signature roll combining tuna, salmon, avocado and cream cheese. Even cats can't resist.",
+      "hamachi": "Hamachi Nigiri",
+      "hamachi.desc": "Fatty yellowtail in season, accented with yuzu kosho. Perfect balance of freshness and richness.",
+      "ebiTempura": "Ebi Tempura Maki",
+      "ebiTempura.desc": "Crispy shrimp tempura with fresh cucumber, drizzled with house-made sweet sauce.",
+      "unagi": "Unagi Roll",
+      "unagi.desc": "Charcoal-grilled eel with house kabayaki sauce, finished with sesame seeds. Rich and savory.",
+      "ikura": "Ikura Gunkan",
+      "ikura.desc": "Plump salmon roe that bursts in your mouth, releasing the fresh essence of the ocean.",
+      "maguroTataki": "Maguro Tataki",
+      "maguroTataki.desc": "Lightly seared tuna with ponzu citrus soy and crispy garlic chips. Complex and refreshing.",
+      "kappaMaki": "Kappa Maki",
+      "kappaMaki.desc": "Clean and crisp cucumber roll. Simple, pure, and the perfect vegetarian choice.",
+      "nekoPurr": "Neko Purrin",
+      "nekoPurr.desc": "Handcrafted matcha pudding with Hokkaido milk and Uji matcha. Adorably cat-shaped.",
+      "misoShiru": "Miso Shiru",
+      "misoShiru.desc": "Traditional white miso soup with silken tofu and fresh wakame seaweed. Warm and comforting.",
+      "edamame": "Edamame",
+      "edamame.desc": "Japanese edamame simply boiled with sea salt. The purest snack to accompany your drinks.",
+      "matchaLatte": "Matcha Latte",
+      "matchaLatte.desc": "A perfect blend of Uji matcha and Hokkaido milk. Available hot or iced.",
+      "sakeFlight": "Sake Tasting Flight",
+      "sakeFlight.desc": "A curated selection of 3 or 5 premium Japanese sakes, from junmai daiginjo to cloudy nigori.",
+      "nekoTemaki": "Neko Temaki",
+      "nekoTemaki.desc": "Hand-rolled temaki shaped like a cat's paw. A classic blend of tuna and salmon wrapped in crispy nori.",
+      "daifukuMochi": "Daifuku Mochi",
+      "daifukuMochi.desc": "Handcrafted Japanese mochi filled with sweet red bean paste and matcha cream. Named after our mascot cat Daifuku."
+    },
+    "ingredient": {
+      "salmonBelly": "Salmon Belly", "sushiRice": "Sushi Rice", "nikiriSoy": "Nikiri Soy",
+      "fattyTuna": "Bluefin Tuna Belly", "freshWasabi": "Fresh Wasabi", "shiso": "Shiso Leaf",
+      "tuna": "Tuna", "salmon": "Salmon", "avocado": "Avocado", "creamCheese": "Cream Cheese",
+      "yellowtail": "Yellowtail", "yuzuKosho": "Yuzu Kosho",
+      "shrimp": "Shrimp", "tempuraBatter": "Tempura Batter", "cucumber": "Cucumber", "kewpie": "Kewpie Mayo",
+      "eel": "Eel", "unagiSauce": "Kabayaki Sauce", "sesame": "Sesame",
+      "salmonRoe": "Salmon Roe", "nori": "Nori Seaweed",
+      "searedTuna": "Seared Tuna", "ponzu": "Ponzu", "garlicChips": "Garlic Chips", "greenOnion": "Green Onion",
+      "matcha": "Matcha", "hokkaidoMilk": "Hokkaido Milk", "azuki": "Red Bean",
+      "whiteMiso": "White Miso", "tofu": "Tofu", "wakame": "Wakame",
+      "edamame": "Edamame", "seaSalt": "Sea Salt",
+      "ceremonialMatcha": "Ceremonial Matcha", "mochi": "Mochi",
+      "junmaiDaiginjo": "Junmai Daiginjo", "junmai": "Junmai", "nigori": "Nigori"
+    },
+    "pairing": {
+      "dassai": "Pairs with: Dassai 23 Junmai Daiginjo",
+      "hakkaisan": "Pairs with: Hakkaisan Junmai Ginjo",
+      "junmai": "Pairs with: Selected Junmai"
+    },
+    "prep": { "5min": "Prep time: ~5 min", "10min": "Prep time: ~10 min", "15min": "Prep time: ~15 min", "20min": "Prep time: ~20 min" },
+    "category": {
+      "recommended": "Chef's Picks", "nigiri": "Nigiri", "maki": "Maki Rolls", "sashimi": "Sashimi",
+      "temaki": "Temaki", "appetizer": "Appetizers", "dessert": "Desserts", "drinks": "Drinks", "special": "Seasonal"
+    },
+    "recommended": "Recommended", "seasonal": "Seasonal", "vegetarian": "Vegetarian",
+    "detail": { "ingredients": "Ingredients", "allergens": "Allergens", "pairing": "Pairing", "prepTime": "Prep Time" },
+    "restaurant": {
+      "name": "Neko Sushi · 猫寿司",
+      "tagline": "Blissful sushi, with our feline friends",
+      "story": "Makoto Tanaka, a sushi shokunin from Tokyo, brought his 20 years of Edomae mastery and love for cats to Shanghai to open Neko Sushi. The restaurant's beloved mascot, a calico cat named 'Daifuku', can be found in every corner of the space. We believe that good food and cats are the two most comforting things in this world.",
+      "address": "No. 188, Julu Road, Jing'an District, Shanghai",
+      "district": "Jing'an District",
+      "nearestStation": "Nearest Subway: West Nanjing Rd (Line 2/12)",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "hours": {
+      "title": "Opening Hours",
+      "weekday": "Mon – Fri",
+      "weekend": "Sat – Sun",
+      "lunch": "Lunch",
+      "dinner": "Dinner",
+      "closed": "Closed Tuesdays"
+    },
+    "footer": { "copyright": "© 2025 Neko Sushi. All rights reserved.", "madeWith": "Made with love & fish in Shanghai" },
+    "lang": { "switch": "Switch Language", "zh": "中文", "en": "English", "ja": "日本語", "ko": "한국어" },
+    "sound": { "mute": "Mute", "unmute": "Unmute" },
+    "notFound": { "title": "Page Not Found", "message": "A cat knocked this page over... Let's go home", "backHome": "Back Home" }
+  }
+}

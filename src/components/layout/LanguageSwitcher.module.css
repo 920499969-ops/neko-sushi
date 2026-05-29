@@ -1,0 +1,80 @@
+.switcher {
+  position: relative;
+  z-index: 10;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--color-washi);
+  font-size: var(--text-sm);
+  color: var(--color-ink-black);
+  transition: background 0.25s, border-color 0.25s;
+  cursor: pointer;
+}
+
+.trigger:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: var(--color-cypress);
+}
+
+.globe {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.currentLabel {
+  font-weight: 500;
+}
+
+.arrow {
+  font-size: 10px;
+  display: inline-block;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 140px;
+  background: var(--color-rice-white);
+  border: 1px solid var(--color-washi);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card-hover);
+  overflow: hidden;
+  padding: 4px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  color: var(--color-charcoal);
+  transition: background 0.15s, color 0.15s;
+  cursor: pointer;
+  text-align: left;
+}
+
+.option:hover {
+  background: var(--color-cream);
+}
+
+.active {
+  color: var(--color-akamai-red);
+  font-weight: 600;
+  background: rgba(200, 75, 49, 0.06);
+}
+
+.check {
+  color: var(--color-akamai-red);
+  font-size: 12px;
+}

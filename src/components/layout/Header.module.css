@@ -1,0 +1,19 @@
+.header { position: fixed; top: 0; left: 0; right: 0; z-index: var(--z-header); padding: 16px 0; transition: background 0.4s, backdrop-filter 0.4s, box-shadow 0.4s, padding 0.4s; }
+.scrolled { background: rgba(253,248,240,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 1px 20px rgba(28,22,19,0.06); padding: 10px 0; }
+.inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--color-ink-black); z-index: 2; }
+.logoIcon { width: 36px; height: 36px; }
+.logoText { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; letter-spacing: 0.02em; }
+.desktopNav { display: flex; align-items: center; gap: 8px; }
+.navLink { position: relative; padding: 8px 16px; font-size: var(--text-sm); font-weight: 500; color: var(--color-charcoal); border-radius: var(--radius-full); transition: color 0.2s, background 0.2s; text-decoration: none; }
+.navLink:hover { color: var(--color-ink-black); background: rgba(28,22,19,0.04); }
+.active { color: var(--color-akamai-red); }
+.underline { position: absolute; bottom: 2px; left: 16px; right: 16px; height: 2px; background: var(--color-akamai-red); border-radius: 1px; }
+.actions { display: flex; align-items: center; gap: 10px; }
+.hamburger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 32px; height: 32px; padding: 4px; cursor: pointer; background: none; border: none; z-index: 2; }
+.hamburger span { display: block; width: 100%; height: 2px; background: var(--color-ink-black); border-radius: 1px; transition: transform 0.3s, opacity 0.3s; }
+.hamburgerOpen span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburgerOpen span:nth-child(2) { opacity: 0; }
+.hamburgerOpen span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobileNav { display: none; }
+@media (max-width: 768px) { .desktopNav { display: none; } .hamburger { display: flex; } .mobileNav { display: flex; flex-direction: column; position: fixed; top: 0; right: 0; bottom: 0; width: 280px; background: var(--color-rice-white); padding: 100px 32px 40px; gap: 8px; box-shadow: -4px 0 30px rgba(28,22,19,0.1); } .mobileLink { display: block; padding: 14px 0; font-size: var(--text-xl); font-family: var(--font-display); color: var(--color-charcoal); border-bottom: 1px solid var(--color-washi); text-decoration: none; transition: color 0.2s; } .mobileLink.active { color: var(--color-akamai-red); } }

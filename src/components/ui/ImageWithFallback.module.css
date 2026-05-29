@@ -1,0 +1,50 @@
+.wrapper {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-washi);
+  width: 100%;
+  height: 100%;
+}
+
+.skeleton {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, var(--color-washi) 30%, var(--color-cream) 50%, var(--color-washi) 70%);
+  background-size: 200% 100%;
+  animation: shimmerKey 1.5s infinite;
+}
+
+@keyframes shimmerKey {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  background: var(--color-washi);
+  gap: 12px;
+}
+
+.fallbackIcon {
+  width: 120px;
+  height: 90px;
+}
+
+.fallbackText {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  color: var(--color-warm-gray);
+}
